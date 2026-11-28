@@ -1,4 +1,4 @@
-﻿# Hi, I'm Yassir Ben Yazza (`yassirdev1`) 👋
+# Hi, I'm Yassir Ben Yazza (`yassirdev1`) 👋
 
 **Full Stack Web Developer** building practical web applications, responsive interfaces, and interactive games.
 
@@ -6,9 +6,9 @@
 
 ### 🛠️ Tech Stack
 
-- **Frontend:** React, TypeScript, JavaScript (ES6+), HTML5, CSS3
+- **Frontend:** React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS
 - **Backend:** PHP, Laravel, REST APIs
-- **Database & Tools:** MySQL, Supabase, Git, GitHub, VS Code
+- **Database & Tools:** MySQL, PostgreSQL, Supabase, Prisma, Git, GitHub, VS Code
 - **Other:** Python, Pygame, Tkinter
 
 ---
@@ -24,13 +24,17 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| **[browser-games-platform](https://github.com/yassirdev1/browser-games-platform)** | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | Browser arcade featuring Tic-Tac-Toe, Pong Pro, and a global leaderboard. Live Demo link will be added after production deployment is verified. |
 | **[my-chantan-app](https://github.com/yassirdev1/my-chantan-app)** | React · TypeScript · Supabase | BedFlow hospital bed coordination application |
 | **[gestion-stagiaires](https://github.com/yassirdev1/gestion-stagiaires)** | Laravel · PHP · MySQL | Internship trainee management web application |
 | **[laravel-blog-cms](https://github.com/yassirdev1/laravel-blog-cms)** | Laravel · PHP · MySQL | Full blog & content management system with admin panel |
-| **[python-games-collection](https://github.com/yassirdev1/python-games-collection)** | Python · Pygame · Tkinter | Collection of 4 desktop games (Pong, Puzzle, Sudoku, Tic-Tac) |
+
+**Additional project:** [python-games-collection](https://github.com/yassirdev1/python-games-collection) — Python · Pygame · Tkinter — four desktop games.
 
 ---
 
 ### 📫 Connect
 
 - **GitHub:** [@yassirdev1](https://github.com/yassirdev1)
+- **Email:** [yassirbenyazza077@gmail.com](mailto:yassirbenyazza077@gmail.com)
+- **LinkedIn:** [Yassir Ben Yazza](https://www.linkedin.com/in/yassir-ben-yazza-03b88a283/)
