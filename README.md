@@ -24,13 +24,12 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[browser-games-platform](https://github.com/yassirdev1/browser-games-platform)** | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | Browser arcade featuring Tic-Tac-Toe, Pong Pro, and a global leaderboard. [Live Demo](https://browser-games-platform.vercel.app) |
-| **[gmao-biomedicale](https://github.com/yassirdev1/gmao-biomedicale)** | Laravel · React · TypeScript · MySQL · Tailwind CSS | Biomedical equipment maintenance management with role-based API, preventive maintenance tracking and PDF reports |
-| **[my-chantan-app](https://github.com/yassirdev1/my-chantan-app)** | React · TypeScript · Supabase | BedFlow hospital bed coordination application. [Live Demo](https://my-chantan-app-self.vercel.app) |
-| **[gestion-stagiaires](https://github.com/yassirdev1/gestion-stagiaires)** | Laravel · PHP · MySQL | Internship trainee management web application |
-| **[laravel-blog-cms](https://github.com/yassirdev1/laravel-blog-cms)** | Laravel · PHP · MySQL | Full blog & content management system with admin panel |
-
-**Additional project:** [python-games-collection](https://github.com/yassirdev1/python-games-collection) — Python · Pygame · Tkinter — four desktop games.
+| **[gmao-biomedicale](https://github.com/yassirdev1/gmao-biomedicale)** | Laravel · React · TypeScript · MySQL · Tailwind CSS | Biomedical equipment maintenance management with role-based API, preventive maintenance tracking, and PDF reports. |
+| **[browser-games-platform](https://github.com/yassirdev1/browser-games-platform)** | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | Browser arcade with Tic-Tac-Toe, Pong Pro, and a global leaderboard. [Live Demo](https://browser-games-platform.vercel.app) |
+| **[my-chantan-app](https://github.com/yassirdev1/my-chantan-app)** | React · TypeScript · Vite · Supabase | BedFlow hospital bed coordination workspace. [Live Demo](https://my-chantan-app-self.vercel.app) |
+| **[gestion-stagiaires](https://github.com/yassirdev1/gestion-stagiaires)** | Laravel · PHP · MySQL | Internship trainee management web application. |
+| **[laravel-blog-cms](https://github.com/yassirdev1/laravel-blog-cms)** | Laravel · PHP · MySQL | Full blog and content management system with admin panel. |
+| **[python-games-collection](https://github.com/yassirdev1/python-games-collection)** | Python · Pygame · Tkinter | Collection of four desktop games and interactive projects. |
 
 ---
 
