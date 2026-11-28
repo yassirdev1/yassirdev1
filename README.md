@@ -25,6 +25,7 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[browser-games-platform](https://github.com/yassirdev1/browser-games-platform)** | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | Browser arcade featuring Tic-Tac-Toe, Pong Pro, and a global leaderboard. [Live Demo](https://browser-games-platform.vercel.app) |
+| **[gmao-biomedicale](https://github.com/yassirdev1/gmao-biomedicale)** | Laravel · React · TypeScript · MySQL · Tailwind CSS | Biomedical equipment maintenance management with role-based API, preventive maintenance tracking and PDF reports |
 | **[my-chantan-app](https://github.com/yassirdev1/my-chantan-app)** | React · TypeScript · Supabase | BedFlow hospital bed coordination application. [Live Demo](https://my-chantan-app-self.vercel.app) |
 | **[gestion-stagiaires](https://github.com/yassirdev1/gestion-stagiaires)** | Laravel · PHP · MySQL | Internship trainee management web application |
 | **[laravel-blog-cms](https://github.com/yassirdev1/laravel-blog-cms)** | Laravel · PHP · MySQL | Full blog & content management system with admin panel |
