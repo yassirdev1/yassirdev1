@@ -24,7 +24,7 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [syndicflow](https://github.com/yassirdev1/syndicflow) | Laravel 12 ? React ? TypeScript ? MySQL ? Tailwind CSS ? PWA | Multi-tenant property management (Syndic) SaaS with centime-precision ledger, PDF receipts, WhatsApp reminders, Super Admin, and mobile PWA. |
+| [syndicflow](https://github.com/yassirdev1/syndicflow) | Laravel 12 · React · TypeScript · MySQL · Tailwind CSS · PWA | Multi-tenant property management (Syndic) SaaS with centime-precision ledger, PDF receipts, WhatsApp reminders, Super Admin, and mobile PWA. |
 | **[gmao-biomedicale](https://github.com/yassirdev1/gmao-biomedicale)** | Laravel · React · TypeScript · MySQL · Tailwind CSS | Biomedical equipment maintenance management with role-based API, preventive maintenance tracking, and PDF reports. |
 | **[browser-games-platform](https://github.com/yassirdev1/browser-games-platform)** | Next.js · TypeScript · Prisma · PostgreSQL · Tailwind CSS | Browser arcade with Tic-Tac-Toe, Pong Pro, and a global leaderboard. [Live Demo](https://browser-games-platform.vercel.app) |
 | **[my-chantan-app](https://github.com/yassirdev1/my-chantan-app)** | React · TypeScript · Vite · Supabase | BedFlow hospital bed coordination workspace. [Live Demo](https://my-chantan-app-self.vercel.app) |
